@@ -1,5 +1,5 @@
-<img src="/images/photo2_pixel.jpg#only-light" alt="Bhanu Pratap Sharma" width="175" style="float: left; border-radius: 5px; margin-left: 0px; margin-right: 20px; margin-bottom: 10px; border: 0px solid #ccc;" class="only-light">
-<img src="/images/photo2_pixel.jpg#only-dark" alt="Bhanu Pratap Sharma" width="175" style="float: left; border-radius: 5px; margin-left: 0px; margin-right: 20px; margin-bottom: 10px; border: 0px solid #ccc;" class="only-dark">
+<img src="/images/photo2_pixel.jpeg#only-light" alt="Bhanu Pratap Sharma" width="175" style="float: left; border-radius: 5px; margin-left: 0px; margin-right: 20px; margin-bottom: 10px; border: 0px solid #ccc;" class="only-light">
+<img src="/images/photo2_pixel.jpeg#only-dark" alt="Bhanu Pratap Sharma" width="175" style="float: left; border-radius: 5px; margin-left: 0px; margin-right: 20px; margin-bottom: 10px; border: 0px solid #ccc;" class="only-dark">
 
 ### Welcome to My Research Website
 
